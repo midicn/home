@@ -20,6 +20,7 @@ Disallow: /data/
 Disallow: /meta/
 Disallow: /midi/
 Disallow: /files/
+Disallow: /en/course/course-l29-daw/
 Disallow: /culture/ceremony-and-music/
 Disallow: /en/culture/ceremony-and-music/
 Disallow: /culture/charts-and-awards/
@@ -73,6 +74,7 @@ Disallow: /data/
 Disallow: /meta/
 Disallow: /midi/
 Disallow: /files/
+Disallow: /en/course/course-l29-daw/
 Disallow: /culture/ceremony-and-music/
 Disallow: /en/culture/ceremony-and-music/
 Disallow: /culture/charts-and-awards/

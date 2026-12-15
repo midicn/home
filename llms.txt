@@ -17,18 +17,18 @@ This curated discovery index grants no model-training or third-party material ri
 - [学音乐｜midicn](https://midicn.com/learn/): 从想弄懂的问题开始，找到乐理、乐器、音乐史和词典里的具体内容。
 - [做音乐｜midicn](https://midicn.com/make/): 从写歌、编曲到录音和混音，按手头要做的事找内容。
 - [关于midicn · midicn](https://midicn.com/about/): 始于1999年的音乐故事，以及今天的midicn
-- [成人音乐教育：和儿童班完全不同的设计 · midicn](https://midicn.com/culture/adult-education/): 成人学的不是技能，是把一件被打断的事做完的能力
-- [专辑时代：怎么开始，又怎么结束 · midicn](https://midicn.com/culture/album-era/): 专辑不是自然的单位，是媒介的孩子——这一代孩子已长大
-- [背景音乐的利与弊：一边工作一边听 · midicn](https://midicn.com/culture/background-music/): 它既不是「专注神器」也不是「效率毒药」——依任务、依人、依音乐
-- [知识共享（CC）许可家族：六个组合怎么读 · midicn](https://midicn.com/culture/cc-license-family/): 标准化许可 = 作者预先说好「哪些自由当场给你」
-- [中国著作权法的音乐条款：语境与要点 · midicn](https://midicn.com/culture/china-copyright-notes/): 理解中国的音乐版权，先抓住几条「中国定语」
-- [一首歌上有几层权利 · midicn](https://midicn.com/culture/copyright-composition/): 作品、录音、表演——一首歌在制度上是「一叠」东西
-- [保护期怎么算：50 年、70 年与「公有领域」 · midicn](https://midicn.com/culture/copyright-duration/): 保护期是有限的——有限，是制度设计的一部分
-- [版权常见误区：十条说法十条回应 · midicn](https://midicn.com/culture/copyright-myths/): 它们都在「听起来对」和「真的对」之间——逐条清点
-- [翻唱要不要授权：两条轨道的区别 · midicn](https://midicn.com/culture/cover-vs-copy/): 重新演唱和搬运录音，是两件性质完全不同的事
-- [耳虫：洗脑旋律是怎么钻进脑子的 · midicn](https://midicn.com/culture/earworms/): 不是脑子坏了——是记忆系统在正常运转，只是忘了「关机」
-- [音乐怎么引发情绪：期待与解决 · midicn](https://midicn.com/culture/emotion-mechanism/): 音乐不携带情绪——它建造期待，然后满足你、延迟你、或骗你
-- [考级体系面面观：它们各自在考什么 · midicn](https://midicn.com/culture/exam-systems/): 考级不是难度刻度，是能力抽样；抽的是哪一面要看清楚
+- [音乐课 · 从零到专业 · midicn](https://midicn.com/course/course-index/): 五阶段 32 课：读谱、乐理、音乐史、乐器、制作，学完相当于读完大学音乐课程。
+- [第 1 课 · 声音是什么 · midicn](https://midicn.com/course/course-l01-sound/): 从振动到听见：音高、响度、音色三件事，一次分清。
+- [第 2 课 · 五线谱与谱号 · midicn](https://midicn.com/course/course-l02-staff/): 五根线怎么读：谱号定基准，线间定位置，音符定音高。
+- [第 3 课 · 节奏与拍子 · midicn](https://midicn.com/course/course-l03-rhythm/): 音高有了，还差长短：时值、拍号、强弱拍，立起时间骨架。
+- [第 4 课 · 音程与音阶 · midicn](https://midicn.com/course/course-l04-scale/): 两个音的距离叫音程，一排音高排成阶梯叫音阶——和声与旋律都从这来。
+- [第 5 课 · 简谱与首调 · midicn](https://midicn.com/course/course-l05-jianpu/): 中文世界常用简谱：数字记音高，首调唱名跟着调走——两套读谱法打通。
+- [第 6 课 · 读谱练习 · midicn](https://midicn.com/course/course-l06-sightread/): 阶段一收官：给一段旋律独立读出来——把读谱、节奏、音程合起来用。
+- [第 7 课 · 音程深化：和弦 · midicn](https://midicn.com/course/course-l07-chords/): 三个音叠起来是三和弦，四个音是七和弦——和声的最小单位。
+- [第 8 课 · 调与调号 · midicn](https://midicn.com/course/course-l08-key/): 调号告诉你这是哪个调：升降号的多少与位置，关系大小调共享调号。
+- [第 9 课 · 和声进行 · midicn](https://midicn.com/course/course-l09-harmony/): 和弦连着走才有家感：正三和、终止式、声部进行，讲和弦怎么走。
+- [第 10 课 · 曲式 · midicn](https://midicn.com/course/course-l10-form/): 一首曲子怎么搭骨架：一段体、二段体、三段体、奏鸣曲式。
+- [第 11 课 · 织体 · midicn](https://midicn.com/course/course-l11-texture/): 多声部在一起是主调还是复调：旋律与伴奏、声部独立与模仿。
 
 ## English
 
