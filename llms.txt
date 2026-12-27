@@ -16,7 +16,7 @@ This curated discovery index grants no model-training or third-party material ri
 - [midicn · midicn](https://midicn.com/): midicn：听音乐，学音乐，做音乐。查找MIDI曲库、音色库、乐理、乐器、音乐史、词典与音乐制作资料。
 - [学音乐｜midicn](https://midicn.com/learn/): 从想弄懂的问题开始，找到乐理、乐器、音乐史和词典里的具体内容。
 - [做音乐｜midicn](https://midicn.com/make/): 从写歌、编曲到录音和混音，按手头要做的事找内容。
-- [关于midicn · midicn](https://midicn.com/about/): 始于1999年的音乐故事，以及今天的midicn
+- [关于本站 · midicn](https://midicn.com/about/): 本站内容范围、使用提醒与权利说明
 - [音乐课 · 从零到专业 · midicn](https://midicn.com/course/course-index/): 五阶段 32 课：读谱、乐理、音乐史、乐器、制作，学完相当于读完大学音乐课程。
 - [第 1 课 · 声音是什么 · midicn](https://midicn.com/course/course-l01-sound/): 从振动到听见：音高、响度、音色三件事，一次分清。
 - [第 2 课 · 五线谱与谱号 · midicn](https://midicn.com/course/course-l02-staff/): 五根线怎么读：谱号定基准，线间定位置，音符定音高。
