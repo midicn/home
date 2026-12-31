@@ -43,6 +43,10 @@ Disallow: /culture/three-methods/
 Disallow: /en/culture/three-methods/
 Disallow: /culture/work-and-song/
 Disallow: /en/culture/work-and-song/
+Disallow: /en/entities/entity-018/
+Disallow: /en/entities/entity-058/
+Disallow: /en/entities/entity-066/
+Disallow: /en/entities/entity-098/
 Disallow: /en/legal/privacy/
 Disallow: /en/scene-band-rehearsal/
 Disallow: /en/scene-client-delivery/
@@ -98,6 +102,10 @@ Disallow: /culture/three-methods/
 Disallow: /en/culture/three-methods/
 Disallow: /culture/work-and-song/
 Disallow: /en/culture/work-and-song/
+Disallow: /en/entities/entity-018/
+Disallow: /en/entities/entity-058/
+Disallow: /en/entities/entity-066/
+Disallow: /en/entities/entity-098/
 Disallow: /en/legal/privacy/
 Disallow: /en/scene-band-rehearsal/
 Disallow: /en/scene-client-delivery/
