@@ -17,18 +17,18 @@ This curated discovery index grants no model-training or third-party material ri
 - [学音乐｜midicn](https://midicn.com/learn/): 从想弄懂的问题开始，找到乐理、乐器、音乐史和词典里的具体内容。
 - [做音乐｜midicn](https://midicn.com/make/): 从写歌、编曲到录音和混音，按手头要做的事找内容。
 - [关于本站 · midicn](https://midicn.com/about/): 本站内容范围、使用提醒与权利说明
-- [音乐课 · 从零到专业 · midicn](https://midicn.com/course/course-index/): 五阶段 32 课：读谱、乐理、音乐史、乐器、制作，学完相当于读完大学音乐课程。
-- [第 1 课 · 声音是什么 · midicn](https://midicn.com/course/course-l01-sound/): 从振动到听见：音高、响度、音色三件事，一次分清。
-- [第 2 课 · 五线谱与谱号 · midicn](https://midicn.com/course/course-l02-staff/): 五根线怎么读：谱号定基准，线间定位置，音符定音高。
-- [第 3 课 · 节奏与拍子 · midicn](https://midicn.com/course/course-l03-rhythm/): 音高有了，还差长短：时值、拍号、强弱拍，立起时间骨架。
-- [第 4 课 · 音程与音阶 · midicn](https://midicn.com/course/course-l04-scale/): 两个音的距离叫音程，一排音高排成阶梯叫音阶——和声与旋律都从这来。
-- [第 5 课 · 简谱与首调 · midicn](https://midicn.com/course/course-l05-jianpu/): 中文世界常用简谱：数字记音高，首调唱名跟着调走——两套读谱法打通。
-- [第 6 课 · 读谱练习 · midicn](https://midicn.com/course/course-l06-sightread/): 阶段一收官：给一段旋律独立读出来——把读谱、节奏、音程合起来用。
-- [第 7 课 · 音程深化：和弦 · midicn](https://midicn.com/course/course-l07-chords/): 三个音叠起来是三和弦，四个音是七和弦——和声的最小单位。
-- [第 8 课 · 调与调号 · midicn](https://midicn.com/course/course-l08-key/): 调号告诉你这是哪个调：升降号的多少与位置，关系大小调共享调号。
-- [第 9 课 · 和声进行 · midicn](https://midicn.com/course/course-l09-harmony/): 和弦连着走才有家感：正三和、终止式、声部进行，讲和弦怎么走。
-- [第 10 课 · 曲式 · midicn](https://midicn.com/course/course-l10-form/): 一首曲子怎么搭骨架：一段体、二段体、三段体、奏鸣曲式。
-- [第 11 课 · 织体 · midicn](https://midicn.com/course/course-l11-texture/): 多声部在一起是主调还是复调：旋律与伴奏、声部独立与模仿。
+- [开放数据只读 API：术语表、知识索引、学习路径、MIDI 元数据与播客 RSS · midicn](https://midicn.com/api/): 开放数据 API v1：知识索引、术语表、学习路径、MIDI 元数据与 RSS。
+- [第一集：选本地 AI 音乐模型，先问三个问题 · midicn](https://midicn.com/audio-guides/ep-01-choose-model/): 先定交付物、硬件与用途，再选第一款本地 AI 音乐模型。
+- [第二集：AI 音乐商用许可，MIT 与社区许可差在哪 · midicn](https://midicn.com/audio-guides/ep-02-commercial-license/): 四个本地模型商用条件：MIT、署名、营收门槛与服务条款。
+- [第三集：让 AI 把每一句都唱清楚，歌词要这样写 · midicn](https://midicn.com/audio-guides/ep-03-lyrics/): 从每行字数、换气位到逐行歌词门禁，讲清 AI 歌词怎么写。
+- [第四集：把“好听”写成可执行提示词 · midicn](https://midicn.com/audio-guides/ep-04-prompting/): 七个问题、七层结构、负面约束与 seed：可套用的提示词写法。
+- [第五集：本地 AI 音乐工作站怎么搭，先做硬件自检 · midicn](https://midicn.com/audio-guides/ep-05-local-workstation/): 五步搭工作站：硬件自检、引擎、许可、接入工作台与备份。
+- [第六集：在线工作台、本地运行器与第三方 API 怎么选 · midicn](https://midicn.com/audio-guides/ep-06-studio-workbench/): 在线工作台、本地运行器与第三方 API 三条路径怎么选。
+- [第七集：同题对比，为什么锁住参数比多跑几个模型更重要 · midicn](https://midicn.com/audio-guides/ep-07-same-brief/): 同一主题卡、歌词与参数：同题对比的公平规则与首选判定。
+- [第八集：质量验收，一首 AI 歌到底要查什么 · midicn](https://midicn.com/audio-guides/ep-08-qa-checklist/): 削波、截断、静音、响度与歌词门禁：发布前 QA 清单。
+- [第九集：混音与母带，别把“响”当成“好” · midicn](https://midicn.com/audio-guides/ep-09-mixing-mastering/): 响度、真峰值、低频、中频遮蔽与限幅器：混音验收。
+- [第十集：MV 字幕为什么对不上歌词，问题出在哪 · midicn](https://midicn.com/audio-guides/ep-10-mv-captions/): 从分镜、关键帧到字幕逐句对齐：AI MV 流程与验收。
+- [第十一集：节拍、速度与律动，音乐为什么让人想动 · midicn](https://midicn.com/audio-guides/ep-11-pulse-tempo-groove/): 拍号、BPM、切分与摇摆：三个练习听懂节奏感。
 
 ## English
 

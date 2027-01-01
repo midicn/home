@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>midicn 音频导读</title>
+    <link>https://midicn.com/audio-guides/</link>
+    <atom:link href="https://midicn.com/podcast.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-cn</language>
+    <description>3–5 分钟讲清一个音乐制作、乐理或 AI 音乐问题。由 midicn 编辑，配套文字稿、要点与参考资料见各集页面。</description>
+    <itunes:author>midicn</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Music"/>
+    <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    <image><url>https://midicn.com/assets/media/podcast-cover-1400.png</url><title>midicn 音频导读</title><link>https://midicn.com/audio-guides/</link></image>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 +0800</lastBuildDate>
+    <item>
+      <title>第 01 集｜选本地 AI 音乐模型，先问三个问题</title>
+      <link>https://midicn.com/audio-guides/ep-01-choose-model/</link>
+      <guid isPermaLink="false">midicn-audio-guide-01</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>别急着下载权重：先确认你要做的交付物、电脑能承受的生成规模，以及成品准备用在哪里。</description>
+      <enclosure url="https://midicn.com/assets/content/home/6b53186922a04c46.mp3" length="2506932" type="audio/mpeg"/>
+      <itunes:duration>209</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>别急着下载权重：先确认你要做的交付物、电脑能承受的生成规模，以及成品准备用在哪里。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 02 集｜AI 音乐商用许可，MIT 与社区许可差在哪</title>
+      <link>https://midicn.com/audio-guides/ep-02-commercial-license/</link>
+      <guid isPermaLink="false">midicn-audio-guide-02</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>用一条音频讲清四个本地模型的商用条件：哪些无条件，哪些有营收门槛，哪些要求界面署名或服务化授权。</description>
+      <enclosure url="https://midicn.com/assets/content/home/153c5574eb33bc82.mp3" length="3086213" type="audio/mpeg"/>
+      <itunes:duration>257</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>用一条音频讲清四个本地模型的商用条件：哪些无条件，哪些有营收门槛，哪些要求界面署名或服务化授权。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 03 集｜让 AI 把每一句都唱清楚，歌词要这样写</title>
+      <link>https://midicn.com/audio-guides/ep-03-lyrics/</link>
+      <guid isPermaLink="false">midicn-audio-guide-03</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>从每行字数、换气位、押韵、段落结构到逐行歌词门禁，解释为什么“旋律好听”不等于“歌词唱全了”。</description>
+      <enclosure url="https://midicn.com/assets/content/home/6c0255bcf2dc1b1d.mp3" length="2338277" type="audio/mpeg"/>
+      <itunes:duration>195</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>从每行字数、换气位、押韵、段落结构到逐行歌词门禁，解释为什么“旋律好听”不等于“歌词唱全了”。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 04 集｜把“好听”写成可执行提示词</title>
+      <link>https://midicn.com/audio-guides/ep-04-prompting/</link>
+      <guid isPermaLink="false">midicn-audio-guide-04</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>七个问题、七层结构、负面约束与 seed：一套可以直接套用的 AI 音乐提示词写法。</description>
+      <enclosure url="https://midicn.com/assets/content/home/ce2c41ce042b06cb.mp3" length="2741702" type="audio/mpeg"/>
+      <itunes:duration>228</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>七个问题、七层结构、负面约束与 seed：一套可以直接套用的 AI 音乐提示词写法。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 05 集｜本地 AI 音乐工作站怎么搭，先做硬件自检</title>
+      <link>https://midicn.com/audio-guides/ep-05-local-workstation/</link>
+      <guid isPermaLink="false">midicn-audio-guide-05</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>五步搭起本地工作站：硬件自检、ComfyUI 最小工作流、模型与许可、接入工作台、生成与备份。</description>
+      <enclosure url="https://midicn.com/assets/content/home/e030a9b5dd19371d.mp3" length="3027902" type="audio/mpeg"/>
+      <itunes:duration>252</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>五步搭起本地工作站：硬件自检、ComfyUI 最小工作流、模型与许可、接入工作台、生成与备份。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 06 集｜在线工作台、本地运行器与第三方 API 怎么选</title>
+      <link>https://midicn.com/audio-guides/ep-06-studio-workbench/</link>
+      <guid isPermaLink="false">midicn-audio-guide-06</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>三条生成路径各适合什么场景，怎样在 Studio 工作台里按步骤完成任务、保留记录并保护密钥。</description>
+      <enclosure url="https://midicn.com/assets/content/home/df932ecf1305361b.mp3" length="2653300" type="audio/mpeg"/>
+      <itunes:duration>221</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>三条生成路径各适合什么场景，怎样在 Studio 工作台里按步骤完成任务、保留记录并保护密钥。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 07 集｜同题对比，为什么锁住参数比多跑几个模型更重要</title>
+      <link>https://midicn.com/audio-guides/ep-07-same-brief/</link>
+      <guid isPermaLink="false">midicn-audio-guide-07</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>主题卡、同一份歌词、同一组 BPM、调性、时长和 seed：讲清同题公平规则、自动首选与公开首选的区别。</description>
+      <enclosure url="https://midicn.com/assets/content/home/2fc76c7e2538588e.mp3" length="2454926" type="audio/mpeg"/>
+      <itunes:duration>204</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>主题卡、同一份歌词、同一组 BPM、调性、时长和 seed：讲清同题公平规则、自动首选与公开首选的区别。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 08 集｜质量验收，一首 AI 歌到底要查什么</title>
+      <link>https://midicn.com/audio-guides/ep-08-qa-checklist/</link>
+      <guid isPermaLink="false">midicn-audio-guide-08</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>削波、截断、静音、响度、声场与歌词门禁：一份发布前必须走完的 QA 清单。</description>
+      <enclosure url="https://midicn.com/assets/content/home/9ae26da0f08cc59d.mp3" length="2653655" type="audio/mpeg"/>
+      <itunes:duration>221</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>削波、截断、静音、响度、声场与歌词门禁：一份发布前必须走完的 QA 清单。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 09 集｜混音与母带，别把“响”当成“好”</title>
+      <link>https://midicn.com/audio-guides/ep-09-mixing-mastering/</link>
+      <guid isPermaLink="false">midicn-audio-guide-09</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>响度、真峰值、低频堆积、中频遮蔽、动态与限幅器：用普通设备也能做的混音验收。</description>
+      <enclosure url="https://midicn.com/assets/content/home/49dd1f2dfde2bb2c.mp3" length="2606637" type="audio/mpeg"/>
+      <itunes:duration>217</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>响度、真峰值、低频堆积、中频遮蔽、动态与限幅器：用普通设备也能做的混音验收。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 10 集｜MV 字幕为什么对不上歌词，问题出在哪</title>
+      <link>https://midicn.com/audio-guides/ep-10-mv-captions/</link>
+      <guid isPermaLink="false">midicn-audio-guide-10</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>从分镜、关键帧、镜头时长到字幕逐句对齐，拆解 AI MV 的制作流程与验收要点。</description>
+      <enclosure url="https://midicn.com/assets/content/home/45a5bf9d20c833ae.mp3" length="3025109" type="audio/mpeg"/>
+      <itunes:duration>252</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>从分镜、关键帧、镜头时长到字幕逐句对齐，拆解 AI MV 的制作流程与验收要点。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 11 集｜节拍、速度与律动，音乐为什么让人想动</title>
+      <link>https://midicn.com/audio-guides/ep-11-pulse-tempo-groove/</link>
+      <guid isPermaLink="false">midicn-audio-guide-11</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>从拍号、BPM、强弱拍到切分与摇摆，讲清“节奏感”到底是什么，并给出三个立刻能做的听辨练习。</description>
+      <enclosure url="https://midicn.com/assets/content/home/00f3115e639fbae5.mp3" length="2563684" type="audio/mpeg"/>
+      <itunes:duration>214</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>从拍号、BPM、强弱拍到切分与摇摆，讲清“节奏感”到底是什么，并给出三个立刻能做的听辨练习。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 12 集｜音高、音阶与大小调，明亮和忧郁从哪来</title>
+      <link>https://midicn.com/audio-guides/ep-12-pitch-scale-key/</link>
+      <guid isPermaLink="false">midicn-audio-guide-12</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>不懂五线谱也能听懂：音高、全音半音、大调小调的基本色彩，以及为什么不能只凭快慢判断情绪。</description>
+      <enclosure url="https://midicn.com/assets/content/home/4c309504288ad2b4.mp3" length="2384060" type="audio/mpeg"/>
+      <itunes:duration>199</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>不懂五线谱也能听懂：音高、全音半音、大调小调的基本色彩，以及为什么不能只凭快慢判断情绪。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 13 集｜和弦进行，为什么有些走向听起来就是顺</title>
+      <link>https://midicn.com/audio-guides/ep-13-chord-progressions/</link>
+      <guid isPermaLink="false">midicn-audio-guide-13</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>从三和弦、级数到常见进行与终止式，听懂“回家”和“悬着”的感觉，不靠死背和弦表。</description>
+      <enclosure url="https://midicn.com/assets/content/home/4124428023c6525c.mp3" length="2557135" type="audio/mpeg"/>
+      <itunes:duration>213</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>从三和弦、级数到常见进行与终止式，听懂“回家”和“悬着”的感觉，不靠死背和弦表。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 14 集｜曲式，主歌、副歌和桥段到底在干什么</title>
+      <link>https://midicn.com/audio-guides/ep-14-musical-form/</link>
+      <guid isPermaLink="false">midicn-audio-guide-14</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>流行歌的结构不是模板八股：从主歌叙事、预副歌蓄力、副歌记忆点到桥段换视角，听懂结构如何管理听众注意力。</description>
+      <enclosure url="https://midicn.com/assets/content/home/af3c24dd36b4171c.mp3" length="2790973" type="audio/mpeg"/>
+      <itunes:duration>232</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>流行歌的结构不是模板八股：从主歌叙事、预副歌蓄力、副歌记忆点到桥段换视角，听懂结构如何管理听众注意力。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 15 集｜音乐史上半场，从圣咏到古典</title>
+      <link>https://midicn.com/audio-guides/ep-15-history-chant-to-classical/</link>
+      <guid isPermaLink="false">midicn-audio-guide-15</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>中世纪圣咏、文艺复兴复调、巴洛克通奏低音、古典奏鸣曲式：一条主线听懂西方艺术音乐的来路。</description>
+      <enclosure url="https://midicn.com/assets/content/home/26d2df3104044cd6.mp3" length="2632673" type="audio/mpeg"/>
+      <itunes:duration>219</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>中世纪圣咏、文艺复兴复调、巴洛克通奏低音、古典奏鸣曲式：一条主线听懂西方艺术音乐的来路。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 16 集｜音乐史下半场，从浪漫、录音、爵士到流行与 AI</title>
+      <link>https://midicn.com/audio-guides/ep-16-history-modern-to-ai/</link>
+      <guid isPermaLink="false">midicn-audio-guide-16</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>浪漫主义、录音技术、爵士、摇滚、嘻哈、电子、流媒体与 AI 音乐：技术如何一次次改变谁能做音乐。</description>
+      <enclosure url="https://midicn.com/assets/content/home/44a01362e63d20f9.mp3" length="2779053" type="audio/mpeg"/>
+      <itunes:duration>232</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>浪漫主义、录音技术、爵士、摇滚、嘻哈、电子、流媒体与 AI 音乐：技术如何一次次改变谁能做音乐。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 17 集｜MIDI 是什么，为什么它不是音频文件</title>
+      <link>https://midicn.com/audio-guides/ep-17-what-is-midi/</link>
+      <guid isPermaLink="false">midicn-audio-guide-17</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>音符、力度、控制器、音轨与音色：讲清 MIDI 为什么可编辑、可换音色，以及它在 AI 音乐时代还有什么用。</description>
+      <enclosure url="https://midicn.com/assets/content/home/d42d3e3fa7bc8a14.mp3" length="2711659" type="audio/mpeg"/>
+      <itunes:duration>226</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>音符、力度、控制器、音轨与音色：讲清 MIDI 为什么可编辑、可换音色，以及它在 AI 音乐时代还有什么用。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 18 集｜SoundFont 与采样，音色是从哪来的</title>
+      <link>https://midicn.com/audio-guides/ep-18-soundfont-and-samples/</link>
+      <guid isPermaLink="false">midicn-audio-guide-18</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>采样、音色库、SoundFont 与试听：讲清 MIDI 如何变成声音，以及使用免费音色时要注意的许可问题。</description>
+      <enclosure url="https://midicn.com/assets/content/home/2b863e1a8701a777.mp3" length="2888137" type="audio/mpeg"/>
+      <itunes:duration>241</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>采样、音色库、SoundFont 与试听：讲清 MIDI 如何变成声音，以及使用免费音色时要注意的许可问题。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 19 集｜混响、延迟与声像，音乐的空间是怎么来的</title>
+      <link>https://midicn.com/audio-guides/ep-19-reverb-delay-panning/</link>
+      <guid isPermaLink="false">midicn-audio-guide-19</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>前近后远、左右留位、统一空间：用三个原则听懂混音里的空间感，以及 AI 音频为什么容易糊在中间。</description>
+      <enclosure url="https://midicn.com/assets/content/home/3b1076eaf55287f4.mp3" length="2881528" type="audio/mpeg"/>
+      <itunes:duration>240</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>前近后远、左右留位、统一空间：用三个原则听懂混音里的空间感，以及 AI 音频为什么容易糊在中间。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+    <item>
+      <title>第 20 集｜从模仿到创作，30 天练习法</title>
+      <link>https://midicn.com/audio-guides/ep-20-from-imitation-to-creation/</link>
+      <guid isPermaLink="false">midicn-audio-guide-20</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>把听辨、模仿、改写、完成四个阶段放进 30 天：不追求天赋爆发，只追求每天可验收的一小步。</description>
+      <enclosure url="https://midicn.com/assets/content/home/11b59fbfde42d296.mp3" length="3127905" type="audio/mpeg"/>
+      <itunes:duration>261</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:summary>把听辨、模仿、改写、完成四个阶段放进 30 天：不追求天赋爆发，只追求每天可验收的一小步。</itunes:summary>
+      <itunes:image href="https://midicn.com/assets/media/podcast-cover-1400.png"/>
+    </item>
+  </channel>
+</rss>
